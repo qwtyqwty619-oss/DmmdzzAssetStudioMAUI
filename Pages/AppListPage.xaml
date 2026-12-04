@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="DmmdzzAssetStudioMAUI.Pages.AppListPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="游戏资源查看">
+    <VerticalStackLayout Padding="20" Spacing="15">
+        <Button x:Name="BtnLoadFile" Text="选择并加载Unity资源文件" Clicked="BtnLoadFile_Clicked"/>
+        <Button x:Name="BtnClear" Text="清空资源" Clicked="BtnClear_Clicked"/>
+        <Label Text="日志输出:" FontAttributes="Bold"/>
+        <ScrollView>
+            <Label x:Name="LblLog" Text="等待加载..."/>
+        </ScrollView>
+    </VerticalStackLayout>
+</ContentPage>
